@@ -1028,5 +1028,11 @@ function renderAll() {
 
 renderAll();
 </script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+  </scrip
+    t>
 </body>
 </html>
