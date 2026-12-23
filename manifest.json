@@ -2,7 +2,16 @@
   "name": "Deutz-Fuhrpark & Ernte-Logbuch",
   "short_name": "Deutz-Logbuch",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#144518",
-  "theme_color": "#144518"
+  "theme_color": "#144518",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23144518'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold' font-size='220'%3EDF%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
