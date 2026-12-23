@@ -1,0 +1,8 @@
+{
+  "name": "Deutz-Fuhrpark & Ernte-Logbuch",
+  "short_name": "Deutz-Logbuch",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#144518",
+  "theme_color": "#144518"
+}
